@@ -22,6 +22,12 @@
     "@types/node": "^22.14.0",
     "@vitejs/plugin-react": "^5.0.0",
     "typescript": "~5.8.2",
-    "vite": "^8.3.5"
+    "vite": "^8.3.7"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.0",
+    "es-toolkit": "1.53.1",
+    "semver": "6.3.2",
+    "ws": "8.23.0"
   }
 }
